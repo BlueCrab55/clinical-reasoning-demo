@@ -1,0 +1,17 @@
+[
+  {
+    "ExerciseID": "demo_001",
+    "Name": "Bodyweight Squat",
+    "PrimaryGoal": "Strength",
+    "SpecificApplication": "Assess-Functional-Lifting-Capacity",
+    "Application": "Strength",
+    "MovementPattern": "Squat",
+    "BodyPartsTargetedPrimary": "Quads,Glutes",
+    "Default_ContractionType": "Isotonic",
+    "ContractionType_Options": "Isometric,Isotonic",
+    "SkillLevel": "Beginner",
+    "ROM_Focus": "Full-Range",
+    "Tempo": "2020",
+    "Tags": "General"
+  }
+]

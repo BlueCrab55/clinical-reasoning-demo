@@ -1,0 +1,1 @@
+Run `pip install -r requirements.txt` then `streamlit run app.py`. Upload your Exercise_Library_6.0.xlsx in the sidebar.
